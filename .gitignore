@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+data/flight_prices.csv
+data/labeled_anomalies.csv
+data/flights.db
+.DS_Store
